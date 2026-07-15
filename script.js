@@ -1,8 +1,11 @@
 // ==========================
-// Card Animation on Scroll
+// Card Reveal on Scroll
 // ==========================
+// FIX: was observing ".ace" (the flip-card faces), which conflicted
+// with the flip transform on ".flip-card-inner". Reveal now targets
+// ".flip-card" (the outer wrapper) instead.
 
-const aces = document.querySelectorAll(".ace");
+const flipCards = document.querySelectorAll(".flip-card");
 
 const io = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -15,7 +18,7 @@ const io = new IntersectionObserver((entries) => {
     threshold: 0.2
 });
 
-aces.forEach(card => io.observe(card));
+flipCards.forEach(card => io.observe(card));
 
 
 // ==========================
