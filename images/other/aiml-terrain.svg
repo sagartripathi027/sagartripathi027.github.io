@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 800" width="100%" height="100%" preserveAspectRatio="none">
+  <defs>
+    <!-- Deep Space Sky Gradient -->
+    <linearGradient id="aiSkyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#03020c" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#0b0622" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#020108" stop-opacity="0.98"/>
+    </linearGradient>
+
+    <!-- Mountain Silhouette Shading -->
+    <linearGradient id="aiMountDistant" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#14092b" stop-opacity="0.88"/>
+      <stop offset="60%" stop-color="#0a0418" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#020108" stop-opacity="1"/>
+    </linearGradient>
+
+    <linearGradient id="aiMountMain" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#1b0a38"/>
+      <stop offset="45%" stop-color="#100524"/>
+      <stop offset="100%" stop-color="#03010a"/>
+    </linearGradient>
+
+    <!-- Glowing Cybernetic Violet & Cyan Ridge Gradients -->
+    <linearGradient id="violetNeonRidge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#e879f9" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#00f5ff" stop-opacity="0.6"/>
+    </linearGradient>
+
+    <linearGradient id="aiFireGlowCliff" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff4687" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#ff7b00" stop-opacity="0.88"/>
+      <stop offset="70%" stop-color="#c084fc" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Volumetric Fog Gradients -->
+    <linearGradient id="aiVioletFog" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#020108" stop-opacity="0.98"/>
+      <stop offset="40%" stop-color="#1e0b3c" stop-opacity="0.55"/>
+      <stop offset="75%" stop-color="#a855f7" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#020108" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="aiBaseMist" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#020108" stop-opacity="1"/>
+      <stop offset="60%" stop-color="#0a0418" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0a0418" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Glow Filters -->
+    <filter id="neonVioletGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softAuraGlow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="15" result="softBlur"/>
+      <feMerge>
+        <feMergeNode in="softBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Distant Cosmic Nebula Atmosphere Behind Monolith -->
+  <ellipse cx="1450" cy="280" rx="460" ry="240" fill="#a855f7" opacity="0.08" filter="url(#softAuraGlow)"/>
+  <ellipse cx="1580" cy="200" rx="300" ry="180" fill="#00f5ff" opacity="0.06" filter="url(#softAuraGlow)"/>
+  <ellipse cx="500" cy="380" rx="420" ry="200" fill="#6366f1" opacity="0.06" filter="url(#softAuraGlow)"/>
+
+  <!-- Celestial Orbiting Ring & Planet (Inspired by reference image in top right) -->
+  <g transform="translate(1640, 150) rotate(-25)" opacity="0.75">
+    <ellipse cx="0" cy="0" rx="145" ry="34" fill="none" stroke="#c084fc" stroke-width="2" opacity="0.7" filter="url(#neonVioletGlow)"/>
+    <ellipse cx="0" cy="0" rx="145" ry="34" fill="none" stroke="#f472b6" stroke-width="0.9" opacity="0.85"/>
+    <!-- Glowing Celestial Orb / Moon with ring intersection -->
+    <circle cx="90" cy="-14" r="9.5" fill="#f5d0fe" filter="url(#neonVioletGlow)"/>
+    <circle cx="90" cy="-14" r="20" fill="#c084fc" opacity="0.3" filter="url(#softAuraGlow)"/>
+    <circle cx="90" cy="-14" r="5" fill="#ffffff"/>
+  </g>
+
+  <!-- LAYER 1: Distant Jagged Peaks (Background horizon) -->
+  <path d="M 0 800 L 0 450 L 140 470 L 290 430 L 440 480 L 610 420 L 760 460 L 920 400 L 1080 440 L 1220 370 L 1360 410 L 1500 330 L 1650 390 L 1800 320 L 1920 360 L 1920 800 Z" fill="url(#aiMountDistant)"/>
+
+  <!-- Distant Fog Layer -->
+  <rect x="0" y="370" width="1920" height="430" fill="url(#aiVioletFog)" opacity="0.55"/>
+
+  <!-- LAYER 2: Massive Towering Monolith Mountain (Right-center matching reference) -->
+  <!-- Main Peak Silhouette: Rises to Y=115 near X=1270 -->
+  <path d="M 620 800 L 760 610 L 880 530 L 970 450 L 1080 340 L 1170 230 L 1250 125 L 1270 115 L 1305 155 L 1385 265 L 1475 385 L 1595 515 L 1740 635 L 1920 720 L 1920 800 Z" fill="url(#aiMountMain)"/>
+
+  <!-- Left Shadow / Deep Shaded Crag Facets of the Monolith -->
+  <path d="M 760 610 L 880 530 L 1000 480 L 1110 370 L 1210 270 L 1270 115 L 1240 215 L 1180 335 L 1100 455 L 1010 555 L 910 675 L 830 800 Z" fill="#070214" opacity="0.8"/>
+
+  <!-- Fiery Magenta / Orange Cybernetic Glowing Cliffside (Directly matching reference image!) -->
+  <path d="M 1270 115 L 1298 175 L 1324 235 L 1365 315 L 1405 405 L 1465 505 L 1545 615 L 1635 725" stroke="url(#aiFireGlowCliff)" stroke-width="3.5" fill="none" opacity="0.85" filter="url(#neonVioletGlow)"/>
+  <path d="M 1298 175 L 1282 225 L 1312 285 L 1352 375 L 1382 475 L 1442 585" stroke="#ff007f" stroke-width="2" fill="none" opacity="0.75" filter="url(#neonVioletGlow)"/>
+  <path d="M 1324 235 L 1350 300 L 1390 390 L 1430 490" stroke="#ffaa00" stroke-width="1.8" fill="none" opacity="0.7"/>
+
+  <!-- Electric Violet & Cyan Glowing Crest & Silhouette Rim Highlights -->
+  <path d="M 970 450 L 1080 340 L 1170 230 L 1250 125 L 1270 115 L 1305 155 L 1335 215" stroke="url(#violetNeonRidge)" stroke-width="3.2" fill="none" filter="url(#neonVioletGlow)"/>
+  <path d="M 1250 125 L 1270 115" stroke="#ffffff" stroke-width="2.6" fill="none"/>
+
+  <!-- Left Facet Neon Cyan Accents -->
+  <path d="M 1110 370 L 1180 335 L 1240 215" stroke="#00f5ff" stroke-width="1.8" fill="none" opacity="0.6" filter="url(#neonVioletGlow)"/>
+  <path d="M 880 530 L 1000 480" stroke="#c084fc" stroke-width="1.6" fill="none" opacity="0.6"/>
+
+  <!-- LAYER 3: Midground Dark Craggy Ridges (Left & Foreground) -->
+  <path d="M 0 800 L 0 570 L 120 540 L 230 560 L 350 510 L 470 550 L 600 500 L 740 550 L 890 510 L 1030 570 L 1210 540 L 1390 600 L 1570 560 L 1750 620 L 1920 590 L 1920 800 Z" fill="#060212"/>
+
+  <!-- Violet/Magenta Rim Light along Midground Ridges -->
+  <path d="M 0 570 L 120 540 L 230 560 L 350 510 L 470 550 L 600 500 L 740 550 L 890 510" stroke="url(#violetNeonRidge)" stroke-width="2" fill="none" opacity="0.65" filter="url(#neonVioletGlow)"/>
+
+  <!-- Volumetric Mist in the Valley Basin -->
+  <rect x="0" y="470" width="1920" height="330" fill="url(#aiVioletFog)" opacity="0.68"/>
+  <ellipse cx="620" cy="640" rx="560" ry="130" fill="#a855f7" opacity="0.08" filter="url(#softAuraGlow)"/>
+  <ellipse cx="1420" cy="660" rx="600" ry="140" fill="#ec4899" opacity="0.07" filter="url(#softAuraGlow)"/>
+
+  <!-- Foreground Dark Baseline / Floor Silhouette with reflections -->
+  <path d="M 0 800 L 0 700 L 190 680 L 390 720 L 630 670 L 900 710 L 1160 680 L 1430 730 L 1690 690 L 1920 720 L 1920 800 Z" fill="#020108"/>
+  <path d="M 190 680 L 390 720 L 630 670 L 900 710" stroke="#c084fc" stroke-width="1.3" fill="none" opacity="0.4"/>
+
+  <!-- Base Darkness Fade -->
+  <rect x="0" y="650" width="1920" height="150" fill="url(#aiBaseMist)"/>
+</svg>
+

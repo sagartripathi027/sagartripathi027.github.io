@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" opacity="0.85">
+  <defs>
+    <radialGradient id="starGlowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f5ff" stop-opacity="1"/>
+      <stop offset="40%" stop-color="#00f5ff" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#00f5ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="starGlowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="1"/>
+      <stop offset="40%" stop-color="#c084fc" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebulaCluster" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.12"/>
+      <stop offset="60%" stop-color="#1e1b4b" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#02040b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Distant faint nebula haze clusters -->
+  <ellipse cx="400" cy="280" rx="350" ry="180" fill="url(#nebulaCluster)"/>
+  <ellipse cx="1550" cy="320" rx="380" ry="220" fill="url(#nebulaCluster)"/>
+  <ellipse cx="960" cy="180" rx="420" ry="140" fill="url(#nebulaCluster)"/>
+
+  <!-- Tiny Sharp Stars (White & Icy Blue) -->
+  <g fill="#ffffff">
+    <circle cx="85" cy="120" r="1.2" opacity="0.75"/>
+    <circle cx="140" cy="240" r="0.8" opacity="0.45"/>
+    <circle cx="210" cy="95" r="1.5" opacity="0.85"/>
+    <circle cx="290" cy="180" r="0.9" opacity="0.5"/>
+    <circle cx="360" cy="310" r="1.1" opacity="0.6"/>
+    <circle cx="430" cy="85" r="1.8" opacity="0.9"/>
+    <circle cx="510" cy="220" r="0.7" opacity="0.4"/>
+    <circle cx="580" cy="140" r="1.4" opacity="0.7"/>
+    <circle cx="670" cy="290" r="1.0" opacity="0.55"/>
+    <circle cx="740" cy="110" r="1.6" opacity="0.8"/>
+    <circle cx="820" cy="260" r="0.8" opacity="0.45"/>
+    <circle cx="890" cy="70" r="1.3" opacity="0.75"/>
+    <circle cx="950" cy="190" r="0.9" opacity="0.5"/>
+    <circle cx="1020" cy="130" r="1.7" opacity="0.85"/>
+    <circle cx="1110" cy="280" r="0.8" opacity="0.4"/>
+    <circle cx="1180" cy="95" r="1.5" opacity="0.8"/>
+    <circle cx="1260" cy="210" r="1.1" opacity="0.65"/>
+    <circle cx="1340" cy="150" r="1.3" opacity="0.7"/>
+    <circle cx="1420" cy="290" r="0.9" opacity="0.5"/>
+    <circle cx="1490" cy="80" r="2.0" opacity="0.95"/>
+    <circle cx="1570" cy="230" r="0.7" opacity="0.4"/>
+    <circle cx="1640" cy="120" r="1.6" opacity="0.8"/>
+    <circle cx="1720" cy="270" r="1.0" opacity="0.55"/>
+    <circle cx="1790" cy="90" r="1.4" opacity="0.75"/>
+    <circle cx="1860" cy="210" r="1.2" opacity="0.65"/>
+    
+    <!-- Lower altitude faint stars -->
+    <circle cx="120" cy="480" r="0.8" opacity="0.35"/>
+    <circle cx="260" cy="540" r="1.1" opacity="0.45"/>
+    <circle cx="390" cy="460" r="0.9" opacity="0.4"/>
+    <circle cx="720" cy="510" r="1.2" opacity="0.4"/>
+    <circle cx="1200" cy="490" r="0.8" opacity="0.35"/>
+    <circle cx="1530" cy="520" r="1.1" opacity="0.5"/>
+    <circle cx="1690" cy="470" r="0.9" opacity="0.4"/>
+    <circle cx="1820" cy="550" r="1.3" opacity="0.45"/>
+  </g>
+
+  <!-- Cyan-tinted Glowing Stars -->
+  <g>
+    <circle cx="210" cy="95" r="6" fill="url(#starGlowCyan)"/>
+    <circle cx="430" cy="85" r="7" fill="url(#starGlowCyan)"/>
+    <circle cx="1020" cy="130" r="6.5" fill="url(#starGlowCyan)"/>
+    <circle cx="1490" cy="80" r="8.5" fill="url(#starGlowCyan)"/>
+    <circle cx="1790" cy="90" r="6" fill="url(#starGlowCyan)"/>
+  </g>
+
+  <!-- Violet-tinted Glowing Stars -->
+  <g>
+    <circle cx="740" cy="110" r="6.5" fill="url(#starGlowViolet)"/>
+    <circle cx="1180" cy="95" r="6" fill="url(#starGlowViolet)"/>
+    <circle cx="1640" cy="120" r="7" fill="url(#starGlowViolet)"/>
+  </g>
+
+  <!-- Cross flare sparkle stars -->
+  <g stroke="#ffffff" stroke-width="0.8" opacity="0.75">
+    <line x1="430" y1="75" x2="430" y2="95"/>
+    <line x1="420" y1="85" x2="440" y2="85"/>
+    <line x1="1490" y1="68" x2="1490" y2="92"/>
+    <line x1="1478" y1="80" x2="1502" y2="80"/>
+  </g>
+</svg>
+
