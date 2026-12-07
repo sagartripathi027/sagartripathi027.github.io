@@ -1,30 +1,61 @@
 # 🚀 Sagar Tripathi — Developer Portfolio
 
-> Personal portfolio website built with modern HTML5, CSS3, Vanilla JavaScript, and an interactive Three.js 3D data-network hero experience. Clean, modular, and 100% compatible with GitHub Pages.
+> Personal developer portfolio built with HTML5, CSS3, Vanilla JavaScript, and Three.js. Features an interactive 3D data-network hero experience, responsive layouts, project showcases, technical skills, certifications, and downloadable resume.
 
-[![GitHub Pages](https://img.shields.io/badge/Live-GitHub%20Pages-00f5a0?style=flat-square&logo=github)](https://sagartripathi027.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-00f5a0?style=flat-square&logo=vercel)](https://portfoliovercelapp-six.vercel.app)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)](https://threejs.org/)
 
 ---
 
-## 👤 About
+## 👨‍💻 About
 
-**Sagar Tripathi** — Computer Science Engineering undergraduate (AI & Data Science, 2023–2027) at Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV), Bhopal. Focused on **Python Backend Systems**, **RESTful APIs** (FastAPI, Flask), Database Engineering (SQLite, MySQL, PostgreSQL, MongoDB), Docker containerization, and intelligent data pipelines.
+**Sagar Tripathi** — Computer Science undergraduate specializing in Artificial Intelligence and Data Science (2023–2027).
+
+Currently pursuing B.Tech at **Shri Ram Group of Institutions, Jabalpur**.
+
+Interested in Python development, backend engineering, RESTful APIs, database management, and AI/ML applications.
+
+My technical focus includes:
+
+- Python programming and backend development
+- FastAPI, Django, and Flask
+- REST API development and integration
+- SQL, PostgreSQL, SQLite, and database management
+- Data analysis and machine learning
+- Git, Docker, Linux, and deployment fundamentals
 
 ---
 
-## 🗂️ Sections
+## 🗂️ Portfolio Sections
 
-- **Hero** — 2-Column layout with interactive Three.js 3D backend/data network and profile frame
-- **About** — Background, core engineering focus, and academic timeline
-- **Skills** — Categorized technical stack (Languages, Backend, Databases, Tools, Data & AI)
-- **Projects** — Featured production-grade projects with live demos and repositories
-- **Experience** — Hackathons (Hack4Delhi) and engineering symposiums (Techno Genesis)
-- **Certifications** — Verified credentials from Oracle Cloud, Google Cloud, Cisco, Kaggle, and Deloitte
-- **Contact** — Direct contact details and FormSubmit form
+| Section | Description |
+|---|---|
+| **Hero** | Interactive 3D data-network visualization using Three.js |
+| **About** | Academic background and technical interests |
+| **Skills** | Programming languages, backend frameworks, databases, and tools |
+| **Projects** | Selected software development, backend, and AI/ML projects |
+| **Certifications** | Professional certifications and technical credentials |
+| **Contact** | Email, LinkedIn, GitHub, and contact form |
+| **Resume** | Downloadable PDF version of my latest resume |
+
+---
+
+## 🛠️ Technology Stack
+
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- Three.js
+
+**Development & Tools**
+- Git and GitHub
+- VS Code
+- Node.js / npm
+- Live Server
 
 ---
 
@@ -33,46 +64,39 @@
 ```text
 portfolio-new/
 │
-├── index.html                    # Main HTML entry with Three.js importmap
-├── package.json                  # Dev dependency config (live-server)
-├── package-lock.json             # NPM lockfile
-├── README.md                     # Documentation
+├── index.html
+├── package.json
+├── package-lock.json
+├── README.md
 │
 ├── assets/
-│   └── sagar_resume.pdf          # Latest resume PDF
+│   └── sagar_resume.pdf
 │
 ├── images/
-│   ├── profile/                  # Dedicated directory for personal photo
-│   │   └── README.md             # Photo placement instructions
-│   ├── projects/                 # Project preview graphics
+│   ├── profile/
+│   ├── projects/
 │   │   ├── Document-Extractor.png
 │   │   ├── SmartData-Explorer.png
 │   │   └── web-scraper-api.png
-│   ├── certifications/           # Certification badge assets
-│   │   └── README.md
-│   └── other/                    # Preserved visual assets
-│       ├── about.png
-│       ├── ai-ml.jpg
-│       ├── data-project.jpg
-│       ├── developer.png
-│       └── python.jpg
+│   ├── certifications/
+│   └── other/
 │
 ├── css/
-│   ├── style.css                 # Dark futuristic design system & tokens
-│   ├── responsive.css            # Responsive layout & mobile navigation drawer
-│   └── animations.css            # Keyframe animations, reveal observers & accessibility
+│   ├── style.css
+│   ├── responsive.css
+│   └── animations.css
 │
 ├── js/
-│   ├── main.js                   # Application bootstrap
-│   ├── navigation.js             # Accessible mobile navigation & scroll spy
-│   ├── animations.js             # Scroll reveal and interaction handlers
+│   ├── main.js
+│   ├── navigation.js
+│   ├── animations.js
 │   └── three/
-│       ├── scene.js              # Three.js canvas setup, lifecycle & visibility pausing
-│       ├── particles.js          # Dynamic 3D backend node network & data flow
-│       └── effects.js            # Geometric digital core & smooth mouse parallax
+│       ├── scene.js
+│       ├── particles.js
+│       └── effects.js
 │
 └── .vscode/
-    └── settings.json             # Live Server port configuration
+    └── settings.json
 ```
 
 ---
@@ -80,30 +104,59 @@ portfolio-new/
 ## 🚀 Run Locally
 
 ### Option 1 — VS Code Live Server
-1. Right-click `index.html` → **Open with Live Server**
-2. Visit `http://127.0.0.1:5500`
+
+1. Open the project in VS Code.
+2. Right-click `index.html`.
+3. Select **Open with Live Server**.
+4. Visit `http://127.0.0.1:5500`.
 
 ### Option 2 — Node.js
+
+Install dependencies:
+
 ```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
 ---
 
-## 🌐 Deploy to GitHub Pages
+## 📄 Resume
 
-No build step required! Simply push to GitHub:
+My latest resume is available directly through the portfolio.
+
+**File location:**
+
+```text
+assets/sagar_resume.pdf
+```
+
+To update the resume, replace the existing PDF while keeping the same filename. This avoids changing the resume link in `index.html`.
+
+---
+
+## 🌐 Deployment
+
+The portfolio is deployed using **Vercel**.
+
+Live Website: https://portfoliovercelapp-six.vercel.app
+
+### Deploy Updates
+
+Push the latest changes to the connected GitHub repository:
 
 ```bash
 git add .
-git commit -m "feat: phase 2 clean project structure and Three.js hero"
+git commit -m "Update portfolio and resume"
 git push origin main
 ```
 
-Navigate to: **Repository Settings → Pages → Source: Deploy from branch (main) → Save**
-
-Live URL: `https://sagartripathi027.github.io` 🎉
+Vercel automatically builds and deploys changes when GitHub integration is configured.
 
 ---
 
@@ -115,3 +168,14 @@ Live URL: `https://sagartripathi027.github.io` 🎉
 | Phone | [+91 83056 71043](tel:+918305671043) |
 | GitHub | [github.com/sagartripathi027](https://github.com/sagartripathi027) |
 | LinkedIn | [linkedin.com/in/sagartripathi027](https://www.linkedin.com/in/sagartripathi027/) |
+| Portfolio | [Visit Website](https://portfoliovercelapp-six.vercel.app) |
+
+---
+
+<p align="center">
+  Designed and developed by <strong>Sagar Tripathi</strong>
+</p>
+
+<p align="center">
+  <i>Building practical software solutions through Python, backend engineering, and AI.</i>
+</p>
